@@ -319,6 +319,8 @@ PRODUCT_PACKAGES += \
     libGPreqcancel \
     libGPreqcancel_svc \
     libOpenCL \
+    libOpenCL_adreno \
+    libadreno_compiler_cl \
     libQ6MSFR_manager_stub \
     libQSEEComAPI \
     libQTEEConnector_listener \
